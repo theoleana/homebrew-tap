@@ -1,6 +1,6 @@
 cask "whirlet" do
-  version "1.5"
-  sha256 "c880c0cd340425230c44e2e454b08f3bbc440790a1663abcc71fb728e9f11504"
+  version "1.5.1"
+  sha256 "b1a3f8620e6e0ecd8e70d6991b25014b2b44909c867dd7bacd4f8165cf620d28"
 
   url "https://github.com/theoleana/whirlet/releases/download/v#{version}/Whirlet-#{version}.dmg"
   name "Whirlet"
